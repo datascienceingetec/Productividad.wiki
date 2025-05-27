@@ -102,7 +102,7 @@
 
 ---
 
-### 🔹 1. **Valor entregado**
+### 1. **Valor entregado**
 
 Evalúa si el trabajo tuvo impacto real en usuarios o negocio.
 
