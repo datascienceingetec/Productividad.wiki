@@ -1,4 +1,4 @@
-# Automatización
+## Automatización
 **Gaps Detectados:**
 Sin extracción automática de dato
 Proceso manual de generación de informes
