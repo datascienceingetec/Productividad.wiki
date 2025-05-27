@@ -1,6 +1,6 @@
 # Análisis Técnico y Propuesta de Valor - Sistema de Productividad
 
-## 🔍 Análisis Técnico
+## Análisis Técnico
 
 ### Tecnologías y Dependencias Detectadas
 
@@ -42,7 +42,7 @@
 
 ---
 
-## 🗺️ Mapa de Funcionalidades
+## Mapa de Funcionalidades
 
 ### Funcionalidades Actuales
 
@@ -84,7 +84,7 @@
 
 ---
 
-## 🧑‍💻 Análisis de Productividad Remota
+## Análisis de Productividad Remota
 
 ### Definición de Productividad Remota
 
@@ -114,7 +114,7 @@ El sistema actual mide la productividad basándose en:
 
 ---
 
-## 📄 Propuesta de Valor Tentativa
+## Propuesta de Valor Tentativa
 
 ### Objetivo Principal
 
@@ -161,7 +161,7 @@ Sistema integral de medición de productividad remota con análisis avanzado.
 
 ---
 
-## 🚀 Próximos Pasos Recomendados
+## Próximos Pasos Recomendados
 
 **Validación con Stakeholders:**
 - Reuniones de alineación
