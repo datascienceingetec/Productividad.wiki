@@ -49,10 +49,10 @@ Debe contener hojas nombradas por fecha (formato `YYYY-MM-DD`) que incluyan las 
 
 | Métrica             | Filename            | Fuente                     |
 |---------------------|---------------------|-----------------------------|
-| Correo electrónico  | `data_cleaned.xlsx` | Datos de correo electrónico |
-| Uso de archivos     | `data_cleaned.xlsx` | Actividad en archivos       |
-| Chats               | `chats_source.csv`  | Registros de chat           |
-| Reuniones           | `Meetings.xlsx`     | Calendario y reuniones      |
+| Correo electrónico  | `data_cleaned.xlsx` | Datos de correo electrónico (Drive) |
+| Uso de archivos     | `data_cleaned.xlsx` | Actividad en archivos (Drive)      |
+| Chats               | `chats_source.csv`  | Registros de chat    (Drive)       |
+| Reuniones           | `Meetings.xlsx`     | Calendario y reuniones  (Drive)    |
 | Uso de Autodesk     | `Autodesk.xlsx`     | [Actividad en Software](https://manage.autodesk.com/login?t=/reports)|
-| Conexiones VPN      | `VPN.csv`           | Accesos remotos vía VPN     |
+| Conexiones VPN      | `VPN.csv`           | Accesos remotos vía VPN  (Drive)   |
 
