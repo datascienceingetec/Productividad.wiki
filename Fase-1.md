@@ -43,7 +43,7 @@ Proceso manual de generación de informes
 
 ### Historia de Usuario - Exposición de Datos vía API
 
-**ID**: HU-API-002  
+**ID**: HU-API-001  
 **Título**: Exposición de métricas de productividad mediante API REST
 
 **Como** desarrollador de sistemas, 
@@ -83,7 +83,7 @@ Proceso manual de generación de informes
 
 ### Historia de Usuario - Visualización de Productividad en Dashboard
 
-**ID**: HU-DASH-003 
+**ID**: HU-DASH-001 
 **Título**: Dashboard interactivo para monitoreo de productividad por empleado
 
 **Como** supervisor de equipo,  
