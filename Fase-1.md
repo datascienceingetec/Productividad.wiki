@@ -1,3 +1,5 @@
+# Historias de Usuario
+
 ## Automatización
 **Gaps Detectados:** Sin extracción automática de datos. Proceso manual de generación de informes
 
@@ -103,6 +105,13 @@
 
 ---
 
+### 🖼 Mockup / Referencia Visual
+
+Se adjunta a continuación una vista preliminar (versión beta) del dashboard interactivo propuesto:
+
+[Mockup del Dashboard](https://kzmq2ydv9dfklwe64vgi.lite.vusercontent.net/)
+
+---
 ### Notas Técnicas
 
 * **Frontend**: React.js (preferiblemente con `hooks` y `useEffect` para la carga de datos)
