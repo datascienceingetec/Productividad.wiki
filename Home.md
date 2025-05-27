@@ -47,11 +47,12 @@ Debe contener hojas nombradas por fecha (formato `YYYY-MM-DD`) que incluyan las 
 
 ## Fuentes de Datos por Métrica
 
-| Métrica             | Fuente             |
-|---------------------|--------------------|
-| Correo electrónico  | `data_cleaned.xlsx`|
-| Uso de archivos     | `data_cleaned.xlsx`|
-| Chats               | `chats_source.csv` |
-| Reuniones           | `Meetings.xlsx`    |
-| Uso de Autodesk     | `Autodesk.xlsx`    |
-| Conexiones VPN      | `VPN.csv`          |
+| Métrica             | Filename            | Fuente                     |
+|---------------------|---------------------|-----------------------------|
+| Correo electrónico  | `data_cleaned.xlsx` | Datos de correo electrónico |
+| Uso de archivos     | `data_cleaned.xlsx` | Actividad en archivos       |
+| Chats               | `chats_source.csv`  | Registros de chat           |
+| Reuniones           | `Meetings.xlsx`     | Calendario y reuniones      |
+| Uso de Autodesk     | `Autodesk.xlsx`     | [Actividad en Software](https://manage.autodesk.com/login?t=/reports)|
+| Conexiones VPN      | `VPN.csv`           | Accesos remotos vía VPN     |
+
