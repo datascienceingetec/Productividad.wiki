@@ -1,6 +1,3 @@
-# Anotaciones para tener en cuenta
-
-
 # Documentación del Script de Productividad
 
 ## Archivos de Entrada
