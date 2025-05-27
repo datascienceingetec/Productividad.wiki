@@ -22,9 +22,9 @@
 
 * Co-creación con usuarios clave (si existen) o hipótesis fundamentadas.
 
-* e define un propósito claro (“medir productividad con enfoque en entregables, foco y tiempos activos”).
+* Se define un propósito claro (“medir productividad con enfoque en entregables, foco y tiempos activos”).
 
-* Se genera una **misión de ciclo** (equivalente a un sprint, pero flexible):
+* Se genera un **ciclo de trabajo** (equivalente a un sprint, pero flexible):
   Ej: *“Lograr una primera versión funcional de tracking no invasivo de foco y entregables por usuario”*.
 
 * IA copiloto ayuda a:
