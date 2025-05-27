@@ -40,15 +40,14 @@ Gaps Detectados:
 
 **Gaps Detectados**: Falta de acceso programático a los datos. Limitaciones para integrar con otras herramientas o plataformas.
 
----
 
 ### Historia de Usuario - Exposición de Datos vía API
 
-**ID**: HU-API-002
+**ID**: HU-API-002  
 **Título**: Exposición de métricas de productividad mediante API REST
 
-**Como** desarrollador de sistemas,
-**quiero** que el sistema exponga los datos de productividad a través de una API REST segura y estructurada,
+**Como** desarrollador de sistemas, 
+**quiero** que el sistema exponga los datos de productividad a través de una API REST segura y estructurada,    
 **para** poder integrarlos fácilmente con dashboards, aplicaciones móviles u otros sistemas corporativos.
 
 ---
@@ -81,15 +80,14 @@ Gaps Detectados:
 
 **Gaps Detectados**: Visualización poco accesible, análisis limitado a archivos estáticos, sin capacidad de filtrado dinámico ni actualización en tiempo real.
 
----
 
 ### Historia de Usuario - Visualización de Productividad en Dashboard
 
-**ID**: HU-DASH-003
+**ID**: HU-DASH-003 
 **Título**: Dashboard interactivo para monitoreo de productividad por empleado
 
-**Como** supervisor de equipo,
-**quiero** acceder a un dashboard web interactivo conectado a la API de productividad,
+**Como** supervisor de equipo,  
+**quiero** acceder a un dashboard web interactivo conectado a la API de productividad,  
 **para** visualizar métricas clave de conectividad, identificar patrones y tomar decisiones de manera oportuna.
 
 ---
