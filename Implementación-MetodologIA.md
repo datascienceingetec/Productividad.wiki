@@ -89,7 +89,7 @@
 
 ---
 
-### ✅ Resumen visual del flujo 
+### Resumen visual del flujo 
 
 ```plaintext
 📦 Repositorio → 🔍 Descubrimiento IA + humano
@@ -98,7 +98,7 @@
 🔍 Validación funcional → 📈 Feedback real → 🔁 Evolución flexible
 ```
 
-## 🔢 **Métricas clave**
+## **Métricas clave**
 
 ---
 
