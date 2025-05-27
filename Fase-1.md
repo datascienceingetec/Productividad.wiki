@@ -105,7 +105,7 @@
 
 ---
 
-### 🖼 Mockup / Referencia Visual
+### Mockup / Referencia Visual
 
 Se adjunta a continuación una vista preliminar (versión beta) del dashboard interactivo propuesto:
 
