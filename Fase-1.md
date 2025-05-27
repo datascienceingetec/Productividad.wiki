@@ -1,7 +1,5 @@
 ## Automatización
-**Gaps Detectados:**
-Sin extracción automática de dato
-Proceso manual de generación de informes
+**Gaps Detectados:** Sin extracción automática de datos. Proceso manual de generación de informes
 
 ### Historia de Usuario - Automatización de Procesamiento
 
@@ -46,7 +44,7 @@ Proceso manual de generación de informes
 **ID**: HU-API-001  
 **Título**: Exposición de métricas de productividad mediante API REST
 
-**Como** desarrollador de sistemas, 
+**Como** desarrollador de sistemas,    
 **quiero** que el sistema exponga los datos de productividad a través de una API REST segura y estructurada,    
 **para** poder integrarlos fácilmente con dashboards, aplicaciones móviles u otros sistemas corporativos.
 
