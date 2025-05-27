@@ -1,7 +1,7 @@
 # Automatización
-Gaps Detectados:
-**Sin extracción automática de datos**
-**Proceso manual de generación de informes**
+**Gaps Detectados:**
+Sin extracción automática de dato
+Proceso manual de generación de informes
 
 ### Historia de Usuario - Automatización de Procesamiento
 
