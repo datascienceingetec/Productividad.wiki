@@ -109,7 +109,7 @@
 
 Se adjunta a continuación una vista preliminar (versión beta) del dashboard interactivo propuesto:
 
-[Mockup del Dashboard](https://kzmq2ydv9dfklwe64vgi.lite.vusercontent.net/)
+[Mockup del Dashboard](https://kzmjpm984dqqnjoqt3sf.lite.vusercontent.net/)
 
 ---
 ### Notas Técnicas
