@@ -116,3 +116,90 @@ Desarrollar un sistema automatizado que:
 **Todos los errores y eventos se registran en `log.txt`**
 
 
+# Diseño Técnico Mínimo  
+**Historia de Usuario: HU-API-001**  
+**Título**: Exposición de métricas de productividad mediante API REST
+
+---
+
+## 1. Objetivo
+
+Desarrollar una API RESTful que:
+
+- Exponga datos de productividad por empleado, fecha y categoría.
+- Permita integrar los datos con otros sistemas o visualizaciones (dashboards, apps, etc.).
+- Aplique buenas prácticas de diseño de API: verbos HTTP, rutas claras, formatos consistentes.
+- Garantice seguridad mediante autenticación por token o clave de acceso.
+
+---
+
+## 2. Arquitectura General
+
+## 3. Componentes del Sistema
+
+### 3.1. API REST
+
+**Responsabilidad**: Exponer endpoints que devuelvan métricas de productividad.  
+**Formato de salida**: JSON estructurado y documentado.  
+**Framework sugerido**: FastAPI, Flask, Django REST (Python) o Express (Node.js).
+
+**Endpoints requeridos**:
+
+| Método | Ruta                              | Descripción                                                      |
+|--------|-----------------------------------|------------------------------------------------------------------|
+| GET    | `/empleados`                      | Retorna lista de empleados analizados                            |
+| GET    | `/empleado/{email}`               | Retorna el resumen de productividad del empleado especificado    |
+| GET    | `/metricas`                       | Retorna métricas por filtros: fecha, categoría, empleado         |
+
+**Parámetros comunes**:
+- `email`: correo del empleado
+- `fecha_inicio`, `fecha_fin`: rango de fechas
+- `categoria`: tipo de métrica (chat, reuniones, tareas, etc.)
+
+---
+
+### 3.2. Control de Acceso
+
+**Autenticación**:
+- Token de acceso en header HTTP (`Authorization: Bearer <token>`)
+- Alternativa: clave API (`x-api-key`)
+
+**Autorización**:
+- Validación del token/clave contra lista blanca en base de datos o archivo de configuración
+
+---
+
+### 3.3. Validación de Peticiones
+
+- Validación de parámetros requeridos
+- Verificación de formato correcto (email, fecha, etc.)
+- Respuestas con códigos HTTP estándar:
+
+| Código | Descripción                        |
+|--------|------------------------------------|
+| 200    | OK (respuesta exitosa)             |
+| 400    | Bad Request (parámetros inválidos) |
+| 401    | Unauthorized (sin token válido)    |
+| 404    | Not Found (empleado no existe)     |
+| 500    | Internal Server Error              |
+
+---
+
+## 3. Diseño del Modelo de Datos (Ejemplo)
+
+```json
+{
+  "email": "usuario@empresa.com",
+  "nombre": "Juan Pérez",
+  "productividad": {
+    "chat": 142,
+    "reuniones": 4,
+    "tareas_completadas": 7,
+    "autodesk": 3,
+    "vpn_conexiones": 5
+  },
+  "periodo": {
+    "inicio": "2025-05-01",
+    "fin": "2025-05-28"
+  }
+}
