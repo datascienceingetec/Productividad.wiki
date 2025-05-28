@@ -242,3 +242,108 @@ Desarrollar una API RESTful que:
 | Servicio de negocio  | Service Layer              | Aísla la lógica de negocio para facilitar mantenimiento y pruebas.       |
 | Validación de entrada| Decorator                  | Permite validaciones reutilizables antes del procesamiento principal.    |
 | Autenticación        | Strategy                   | Permite implementar diferentes mecanismos de autenticación de forma flexible. |
+
+# Diseño Técnico Mínimo  
+**Historia de Usuario: HU-DASH-001**  
+**Título**: Dashboard interactivo para monitoreo de productividad por empleado
+
+---
+
+## 1. Objetivo
+
+Desarrollar un dashboard web interactivo que:
+
+- Permita a supervisores visualizar y analizar métricas clave de conectividad por empleado.
+- Se alimente dinámicamente desde la API REST definida en la historia HU-API-001.
+- Incluya filtrado, visualizaciones dinámicas, alertas visuales y estilo institucional.
+
+---
+
+## 2. Mockup de Referencia
+
+**Mockup tomado como base**:
+
+- Filtros por fecha, división, departamento, categoría y empleado.
+- Indicadores numéricos de conectividad general, alto rendimiento, alertas y total de empleados.
+- Línea de conectividad por empleado (gráfico de evolución temporal).
+- Barra de conectividad por división.
+- Tabla de conectividad promedio mensual.
+- Alerta visual para empleados con conectividad < 30%.
+
+---
+
+## 3. Arquitectura General
+
+---
+
+## 4. Componentes del Sistema
+
+### 4.1. Interfaz de Usuario (Frontend)
+
+**Tecnologías sugeridas**:  
+- React + Chart.js / Recharts  
+- Vue.js + ECharts (alternativa)
+
+**Funciones clave**:
+
+- Filtros dinámicos: Fecha, división, departamento, categoría, empleado.
+- Visualizaciones:
+  - Línea de conectividad diaria.
+  - Barra comparativa por división.
+  - Tabla de resumen por empleado.
+- Indicadores:
+  - Total de empleados.
+  - Conectividad promedio.
+  - Alertas (< 30%).
+  - Alto rendimiento (> 80%).
+
+**Requisitos visuales**:
+
+- Diseño coherente con identidad institucional.
+- Responsivo para dispositivos móviles.
+- Accesible desde navegadores modernos.
+
+---
+
+### 4.2. Integración con API
+
+**Origen de datos**: API REST implementada en HU-API-001.
+
+**Endpoints consumidos** (ejemplos):
+
+- `GET /empleados`: listado general
+- `GET /empleado/{email}`: resumen individual
+- `GET /metricas?fecha_inicio=&fecha_fin=&categoria=&email=`: datos filtrados
+
+**Formato esperado**: JSON estructurado con métricas y metadatos.
+
+---
+
+### 4.3. Interactividad
+
+- Actualización automática de visualizaciones al cambiar filtros, sin recargar la página.
+- Alerta visual inmediata si hay empleados con baja conectividad.
+- Botones para exportar o actualizar el dashboard.
+- Visualización clara del histórico mensual de conectividad.
+
+---
+
+## 5. Requisitos Mínimos para el MVP
+
+- Filtros funcionales por división, departamento, categoría, empleado y fecha.
+- Gráfica de línea de conectividad diaria por empleado (último mes).
+- Tabla de conectividad promedio mensual.
+- Alerta visual para empleados con conectividad < 30%.
+- Llamadas dinámicas a la API (sin recarga).
+- Diseño responsivo y coherente con identidad visual institucional.
+
+---
+
+## 6. Seguridad y Configuración
+
+- La API debe estar protegida mediante token o clave API.
+- El dashboard debe enviar el token en los headers.
+- Configurar CORS correctamente en el backend.
+- Cargar configuraciones (API URL, token) desde archivo `.env` o variables de entorno.
+
+---
