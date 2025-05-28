@@ -2,7 +2,7 @@
 
 ## Archivos de Entrada
 
-- **`data_cleaned.xlsx`**: Archivo principal con datos de productividad diaria.
+- **`Productividad_Google.xlsx`**: Archivo principal con datos de productividad diaria.
 - **`INFORME_PERSONAL.xlsx`**: Contiene información de los empleados (email y categoría).
 - **`chats_source.csv`**: Registros de chats de los empleados.
 - **`VPN.csv`**: Datos de conexiones VPN.
@@ -32,7 +32,7 @@ Debe contener al menos las siguientes columnas:
 
 ### `data_cleaned.xlsx`
 
-Debe contener hojas nombradas por fecha (formato `YYYY-MM-DD`) que incluyan las siguientes métricas:
+Se genera a partir de `Productividad_Google.xlsx`. Debe contener hojas nombradas por fecha (formato `YYYY-MM-DD`) que incluyan las siguientes métricas:
 
 - Sent emails
 - Email last use
