@@ -203,3 +203,41 @@ Desarrollar una API RESTful que:
     "fin": "2025-05-28"
   }
 }
+
+## 4. Seguridad
+
+- **Autenticación**:
+  - Usar token en el encabezado HTTP (`Authorization: Bearer <token>`).
+- **Protección adicional**:
+  - Habilitar CORS con restricciones por dominio.
+- **Manejo de credenciales**:
+  - Nunca almacenar tokens directamente en el código fuente.
+  - Utilizar `.env` o servicios de gestión de secretos (AWS Secrets Manager, Google Secret Manager).
+
+---
+
+## 7. Requisitos Mínimos para el MVP
+
+- Exponer una API REST funcional con los siguientes endpoints:
+  - `/empleados` (GET)
+  - `/empleado/{email}` (GET)
+  - `/metricas` (GET con filtros)
+- Validación de parámetros y respuestas:
+  - Parámetros requeridos validados antes de ejecutar la lógica.
+  - Respuestas en JSON con estructura clara.
+- Seguridad:
+  - Autenticación básica con token
+  - Manejo correcto de códigos de estado HTTP.
+- Logging básico:
+  - Registro de errores, validaciones fallidas o llamadas mal formadas.
+
+---
+
+## 8. Patrones de Diseño Aplicables
+
+| Componente           | Patrón                     | Propósito                                                                 |
+|----------------------|----------------------------|--------------------------------------------------------------------------|
+| Controladores        | Controller                 | Separa el manejo de rutas HTTP de la lógica de negocio.                  |
+| Servicio de negocio  | Service Layer              | Aísla la lógica de negocio para facilitar mantenimiento y pruebas.       |
+| Validación de entrada| Decorator                  | Permite validaciones reutilizables antes del procesamiento principal.    |
+| Autenticación        | Strategy                   | Permite implementar diferentes mecanismos de autenticación de forma flexible. |
