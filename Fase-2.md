@@ -89,19 +89,7 @@ Desarrollar un sistema automatizado que:
 
 ---
 
-## 4. Archivos Requeridos
-
-| Archivo              | Formato | Validaciones mínimas                          |
-|----------------------|---------|-----------------------------------------------|
-| `data_cleaned.xlsx`  | Excel   | Columnas: Email, Username, Sent emails, Email last use, Edited files, Viewed files, Drive last use, Added files, Other added files|
-| `chat_source.csv`    | CSV     | Columnas: Fecha, Actor|
-| `Meetings.xlsx`      | Excel   | Columnas: `Fecha`, `Duración`, etc.           |
-| `Autodesk.xlsx`      | Excel   | Columnas: `Proyecto`, `Horas`, etc.           |
-| `VPN.csv`            | CSV     | Columnas: `Empleado`, `Conexiones`, etc.      |
-
----
-
-## 5. Ejecución y Automatización
+## 4. Ejecución y Automatización
 
 **Opciones de ejecución automática**:
 
@@ -115,7 +103,7 @@ Desarrollar un sistema automatizado que:
 
 ---
 
-## 6. Seguridad
+## 5. Seguridad
 
 - Autenticación vía OAuth 2.0 o cuenta de servicio
 - Uso de variables de entorno para manejar claves
@@ -123,7 +111,7 @@ Desarrollar un sistema automatizado que:
 
 ---
 
-## 7. Manejo de Errores
+## 6. Manejo de Errores
 
 **Todos los errores y eventos se registran en `log.txt`**
 
