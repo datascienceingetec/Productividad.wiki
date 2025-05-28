@@ -203,6 +203,7 @@ Desarrollar una API RESTful que:
     "fin": "2025-05-28"
   }
 }
+```
 
 ## 4. Seguridad
 
