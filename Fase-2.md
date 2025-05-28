@@ -93,8 +93,8 @@ Desarrollar un sistema automatizado que:
 
 | Archivo              | Formato | Validaciones mínimas                          |
 |----------------------|---------|-----------------------------------------------|
-| `data_cleaned.xlsx`  | Excel   | Columnas: `Empleado`, `Tareas`, etc.          |
-| `chat_source.csv`    | CSV     | Columnas: `Empleado`, `Mensajes`, etc.        |
+| `data_cleaned.xlsx`  | Excel   | Columnas: Email, Username, Sent emails, Email last use, Edited files, Viewed files, Drive last use, Added files, Other added files|
+| `chat_source.csv`    | CSV     | Columnas: Fecha, Actor|
 | `Meetings.xlsx`      | Excel   | Columnas: `Fecha`, `Duración`, etc.           |
 | `Autodesk.xlsx`      | Excel   | Columnas: `Proyecto`, `Horas`, etc.           |
 | `VPN.csv`            | CSV     | Columnas: `Empleado`, `Conexiones`, etc.      |
