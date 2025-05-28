@@ -16,15 +16,9 @@ Desarrollar un sistema automatizado que:
 - Realice todo este flujo sin intervención manual.
 
 ---
+## 2. Componentes del Sistema
 
-## 2. Arquitectura General
-
-
----
-
-## 3. Componentes del Sistema
-
-### 3.1. DriveConnector
+### 2.1. DriveConnector
 
 **Responsabilidad**: Conectarse a Google Drive vía API, identificar y descargar archivos requeridos.  
 **Tecnología sugerida**: Python + `google-api-python-client` o `pydrive2`  
@@ -39,7 +33,7 @@ Desarrollar un sistema automatizado que:
 
 ---
 
-### 3.2. FileValidator
+### 2.2. FileValidator
 
 **Responsabilidad**: Verificar que los archivos requeridos estén presentes, tengan el formato correcto y las columnas necesarias  
 **Entradas**: Rutas locales de los archivos descargados  
@@ -53,7 +47,7 @@ Desarrollar un sistema automatizado que:
 
 ---
 
-### 3.3. DataProcessor
+### 2.3. DataProcessor
 
 **Responsabilidad**: Leer y combinar los datos desde los archivos descargados  
 **Tecnología sugerida**: `pandas`  
@@ -68,7 +62,7 @@ Desarrollar un sistema automatizado que:
 
 ---
 
-### 3.4. ReportGenerator
+### 2.4. ReportGenerator
 
 **Responsabilidad**: Crear el archivo Excel de salida (`reporte_productividad.xlsx`)  
 **Entradas**: DataFrame procesado  
@@ -81,7 +75,7 @@ Desarrollar un sistema automatizado que:
 
 ---
 
-### 3.5. Logger
+### 2.5. Logger
 
 **Responsabilidad**: Registrar errores, advertencias y logs de ejecución en `log.txt`  
 **Entradas**: Mensajes desde cualquier componente  
@@ -89,7 +83,7 @@ Desarrollar un sistema automatizado que:
 
 ---
 
-## 4. Ejecución y Automatización
+## 3. Ejecución y Automatización
 
 **Opciones de ejecución automática**:
 
@@ -103,7 +97,7 @@ Desarrollar un sistema automatizado que:
 
 ---
 
-## 5. Seguridad
+## 4. Seguridad
 
 - Autenticación vía OAuth 2.0 o cuenta de servicio
 - Uso de variables de entorno para manejar claves
@@ -111,7 +105,7 @@ Desarrollar un sistema automatizado que:
 
 ---
 
-## 6. Manejo de Errores
+## 5. Manejo de Errores
 
 **Todos los errores y eventos se registran en `log.txt`**
 
@@ -133,11 +127,9 @@ Desarrollar una API RESTful que:
 
 ---
 
-## 2. Arquitectura General
+## 2. Componentes del Sistema
 
-## 3. Componentes del Sistema
-
-### 3.1. API REST
+### 2.1. API REST
 
 **Responsabilidad**: Exponer endpoints que devuelvan métricas de productividad.  
 **Formato de salida**: JSON estructurado y documentado.  
@@ -158,7 +150,7 @@ Desarrollar una API RESTful que:
 
 ---
 
-### 3.2. Control de Acceso
+### 2.2. Control de Acceso
 
 **Autenticación**:
 - Token de acceso en header HTTP (`Authorization: Bearer <token>`)
@@ -169,7 +161,7 @@ Desarrollar una API RESTful que:
 
 ---
 
-### 3.3. Validación de Peticiones
+### 2.3. Validación de Peticiones
 
 - Validación de parámetros requeridos
 - Verificación de formato correcto (email, fecha, etc.)
@@ -217,7 +209,7 @@ Desarrollar una API RESTful que:
 
 ---
 
-## 7. Requisitos Mínimos para el MVP
+## 5. Requisitos Mínimos para el MVP
 
 - Exponer una API REST funcional con los siguientes endpoints:
   - `/empleados` (GET)
@@ -234,7 +226,7 @@ Desarrollar una API RESTful que:
 
 ---
 
-## 8. Patrones de Diseño Aplicables
+## 6. Patrones de Diseño Aplicables
 
 | Componente           | Patrón                     | Propósito                                                                 |
 |----------------------|----------------------------|--------------------------------------------------------------------------|
@@ -271,14 +263,9 @@ Desarrollar un dashboard web interactivo que:
 - Alerta visual para empleados con conectividad < 30%.
 
 ---
+## 3. Componentes del Sistema
 
-## 3. Arquitectura General
-
----
-
-## 4. Componentes del Sistema
-
-### 4.1. Interfaz de Usuario (Frontend)
+### 3.1. Interfaz de Usuario (Frontend)
 
 **Tecnologías sugeridas**:  
 - React + Chart.js / Recharts  
@@ -305,7 +292,7 @@ Desarrollar un dashboard web interactivo que:
 
 ---
 
-### 4.2. Integración con API
+### 3.2. Integración con API
 
 **Origen de datos**: API REST implementada en HU-API-001.
 
@@ -319,7 +306,7 @@ Desarrollar un dashboard web interactivo que:
 
 ---
 
-### 4.3. Interactividad
+### 3.3. Interactividad
 
 - Actualización automática de visualizaciones al cambiar filtros, sin recargar la página.
 - Alerta visual inmediata si hay empleados con baja conectividad.
@@ -328,7 +315,7 @@ Desarrollar un dashboard web interactivo que:
 
 ---
 
-## 5. Requisitos Mínimos para el MVP
+## 4. Requisitos Mínimos para el MVP
 
 - Filtros funcionales por división, departamento, categoría, empleado y fecha.
 - Gráfica de línea de conectividad diaria por empleado (último mes).
@@ -339,7 +326,7 @@ Desarrollar un dashboard web interactivo que:
 
 ---
 
-## 6. Seguridad y Configuración
+## 5. Seguridad y Configuración
 
 - La API debe estar protegida mediante token o clave API.
 - El dashboard debe enviar el token en los headers.
