@@ -9,6 +9,19 @@
 
 ---
 
+## Modelado, Consideraciones Técnicas y Creación de Historias de Usuario
+
+Estas tareas corresponden a la fase previa al desarrollo (planeación y diseño técnico):
+
+| Actividad                                      | Horas Estimadas | Costo (COP)     |
+| ---------------------------------------------- | --------------- | --------------- |
+| Modelado de arquitectura general               | 6 h             | \$708.000       |
+| Definición de consideraciones técnicas         | 4 h             | \$472.000       |
+| Redacción y validación de historias de usuario | 4 h             | \$472.000       |
+| **Total adicional para planificación**         | **14 h**        | **\$1.652.000** |
+
+---
+
 ## HU-AUTO-001 (Refactorización)
 
 | Tarea                                             | Puntos | Horas  | Costo Estimado  |
@@ -60,14 +73,33 @@
 * 2 personas × 40 h/semana = 80 h/semana
   → **Se completa en 1 semana (aprox. 70 h)**
 
+### Costo Total
+
+* Desarrollo: **70 h** → \$8.260.000
+* Planeación técnica: **14 h** → \$1.652.000
+* **Total Tradicional:** **84 h → \$9.912.000 COP**
+
 
 # MetodologIA
 
 ## 💡 Supuestos para la versión con IA
 
 * **Tarifa hora-hombre**: \$118.000 COP
-* **Estimación basada en tu descripción del progreso con IA**, no en puntos de historia
+* **Estimación basada el progreso real con IA**, no en puntos de historia
 * **Solo se factura tiempo humano efectivo**
+
+---
+
+## Modelado, Consideraciones Técnicas y Creación de Historias de Usuario
+
+Estas tareas corresponden a la fase previa al desarrollo (planeación y diseño técnico):
+
+| Actividad                                      | Horas Estimadas | Costo (COP)     |
+| ---------------------------------------------- | --------------- | --------------- |
+| Modelado de arquitectura general               | 6 h             | \$708.000       |
+| Definición de consideraciones técnicas         | 4 h             | \$472.000       |
+| Redacción y validación de historias de usuario | 4 h             | \$472.000       |
+| **Total adicional para planificación**         | **14 h**        | **\$1.652.000** |
 
 ---
 
@@ -125,6 +157,7 @@
 
 * 27 horas / 2 personas = **13.5 horas de trabajo por persona**
   → Se podría completar en **menos de 2 días laborables**.
+---
 
 ## 💰 Costos de Licencias (mensuales)
 
@@ -139,24 +172,20 @@
 
 ---
 
+* Desarrollo asistido por IA: **27 h** → \$3.186.000
+* Licencias herramientas IA: **\$1.120.000 COP**
+* Planeación técnica: **14 h** → \$1.652.000
+* **Total con IA:** **\$5.958.000 COP**
+
 ## 🧾 Costo Final con IA + Licencias
 
 | Concepto                  | Valor en COP    |
 | ------------------------- | --------------- |
-| Horas de desarrollo (27h) | \$3.186.000     |
+| Horas de desarrollo (27h) | \$4.838.000     |
 | Licencias                 | \$1.120.000     |
-| **Total Final**           | **\$4.306.000** |
+| **Total Final**           | **\$5.958.000** |
 
 ---
-
-### 📌 Conclusión:
-
-Con apoyo de IA y las licencias mencionadas, el desarrollo de las 3 historias de usuario cuesta:
-
-➡️ **\$4.306.000 COP**
-➡️ **\$280 USD aprox.**
-
-🕒 **Duración**: \~13.5 horas por persona (2 personas) → **\~2 días de trabajo**
 
 # Comparación
 
