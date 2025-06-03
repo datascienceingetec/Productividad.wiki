@@ -22,16 +22,16 @@ Estas tareas corresponden a la fase previa al desarrollo (planeación y diseño 
 
 ---
 
-## HU-AUTO-001 (Refactorización)
+## HU-AUTO-001
 
 | Tarea                                             | Puntos | Horas  | Costo Estimado  |
 | ------------------------------------------------- | ------ | ------ | --------------- |
 | Escaneo automático de carpeta en Drive            | 3      | 6      | \$708.000       |
-| Generación de reporte `.xlsx` con métricas        | 3      | 6      | \$708.000       |
+| Refactor Generación de reporte `.xlsx` con métricas        | 1      | 2      | \$236.000       |
 | Registro de logs                                  | 1      | 2      | \$236.000       |
 | Validación de archivos requeridos                 | 2      | 4      | \$472.000       |
 | Configuración externa (`initial_parameters.json`) | 1      | 2      | \$236.000       |
-| **Total HU-AUTO-001**                             | **10** | **20** | **\$2.360.000** |
+| **Total HU-AUTO-001**                             | **8** | **16** | **\$1.888.000** |
 
 ---
 
@@ -42,8 +42,8 @@ Estas tareas corresponden a la fase previa al desarrollo (planeación y diseño 
 | API base + endpoints | 5      | 10     | \$1.180.000     |
 | Autenticación con API Key            | 2      | 4      | \$472.000       |
 | Validación y manejo de errores       | 2      | 4      | \$472.000       |
-| Documentación Swagger o `.md`        | 2      | 4      | \$472.000       |
-| **Total HU-API-001**                 | **11** | **22** | **\$2.596.000** |
+| Documentación Swagger o `.md`        | 1      | 2      | \$236.000       |
+| **Total HU-API-001**                 | **10** | **20** | **\$2.360.000** |
 
 ---
 
@@ -53,9 +53,9 @@ Estas tareas corresponden a la fase previa al desarrollo (planeación y diseño 
 | ------------------------------------------ | ------ | ------ | --------------- |
 | Diseño e implementación visual completo    | 5      | 10     | \$1.180.000     |
 | Filtros dinámicos + conectividad diaria    | 3      | 6      | \$708.000       |
-| Tabla + alertas de baja conectividad       | 3      | 6      | \$708.000       |
+| Tabla + alertas de baja conectividad       | 2      | 4      | \$472.000       |
 | Responsive design + interactividad con API | 3      | 6      | \$708.000       |
-| **Total HU-DASH-001**                      | **14** | **28** | **\$3.304.000** |
+| **Total HU-DASH-001**                      | **13** | **26** | **\$3.068.000** |
 
 ---
 
@@ -63,26 +63,26 @@ Estas tareas corresponden a la fase previa al desarrollo (planeación y diseño 
 
 | Historia    | Puntos | Horas  | Costo Estimado  |
 | ----------- | ------ | ------ | --------------- |
-| HU-AUTO-001 | 10     | 20     | \$2.360.000     |
-| HU-API-001  | 11     | 22     | \$2.596.000     |
-| HU-DASH-001 | 14     | 28     | \$3.304.000     |
-| **Totales** | **35** | **70** | **\$8.260.000** |
+| HU-AUTO-001 | 8     | 16     | \$1.888.000     |
+| HU-API-001  | 10     | 20     | \$2.360.000     |
+| HU-DASH-001 | 13     | 26     | \$3.068.000     |
+| **Totales** | **31** | **62** | **\$7.316.000** |
 
 **Duración estimada**:
 
 * 2 personas × 40 h/semana = 80 h/semana
-  → **Se completa en 1 semana (aprox. 70 h)**
+  → **Se completa en 1 semana (aprox. 62 h)**
 
 ### Costo Total
 
-* Desarrollo: **70 h** → \$8.260.000
+* Desarrollo: **62 h** → \$7.316.000
 * Planeación técnica: **14 h** → \$1.652.000
-* **Total Tradicional:** **84 h → \$9.912.000 COP**
+* **Total Tradicional:** **84 h → \$8.968.000 COP**
 
 
 # MetodologIA
 
-## 💡 Supuestos para la versión con IA
+## Supuestos para la versión con IA
 
 * **Tarifa hora-hombre**: \$118.000 COP
 * **Estimación basada el progreso real con IA**, no en puntos de historia
@@ -153,13 +153,7 @@ Estas tareas corresponden a la fase previa al desarrollo (planeación y diseño 
 | HU-DASH-001 | 9      | \$1.062.000     |
 | **Totales** | **27** | **\$3.186.000** |
 
-**Duración estimada:**
-
-* 27 horas / 2 personas = **13.5 horas de trabajo por persona**
-  → Se podría completar en **menos de 2 días laborables**.
----
-
-## 💰 Costos de Licencias (mensuales)
+### Costos de Licencias (mensuales)
 
 | Herramienta           | Costo por unidad | Unidades / Usuarios | Total USD | Total COP (Tasa ≈ \$4.000) |
 | --------------------- | ---------------- | ------------------- | --------- | -------------------------- |
@@ -170,26 +164,21 @@ Estas tareas corresponden a la fase previa al desarrollo (planeación y diseño 
 | SonarQube             | \$32             | 1                   | \$32      | \$128.000                  |
 | **Total Licencias**   |                  |                     | **\$280** | **\$1.120.000 COP**        |
 
----
+**Duración estimada:**
+
+* 27 horas / 2 personas = **13.5 horas de trabajo por persona**
+  → Se podría completar en **menos de 2 días laborables**.
+
+**Costo Total**
 
 * Desarrollo asistido por IA: **27 h** → \$3.186.000
 * Licencias herramientas IA: **\$1.120.000 COP**
 * Planeación técnica: **14 h** → \$1.652.000
 * **Total con IA:** **\$5.958.000 COP**
 
-## 🧾 Costo Final con IA + Licencias
-
-| Concepto                  | Valor en COP    |
-| ------------------------- | --------------- |
-| Horas de desarrollo (27h) | \$4.838.000     |
-| Licencias                 | \$1.120.000     |
-| **Total Final**           | **\$5.958.000** |
-
 ---
 
 # Comparación
-
-# **Resumen Ejecutivo: Impacto del Uso de IA en Desarrollo de Software**
 
 ## 1. Resultados del Caso Estudiado
 
@@ -200,26 +189,26 @@ Se evaluó el desarrollo de tres historias de usuario del proyecto **Productivid
 
 | Historia de Usuario | Horas Tradicional | Horas con IA | Reducción (%) |
 | ------------------- | ----------------- | ------------ | ------------- |
-| HU-AUTO-001         | 20                | 10           | 50%           |
-| HU-API-001          | 22                | 8            | 63.6%         |
-| HU-DASH-001         | 28                | 9            | 67.9%         |
+| HU-AUTO-001         | 16                | 10           | 36.5%           |
+| HU-API-001          | 20                | 8            | 60.6%         |
+| HU-DASH-001         | 26                | 9            | 65.3%         |
 
 **Total:**
 
-* Enfoque tradicional: 70 horas
+* Enfoque tradicional: 62 horas
 * Con IA: 27 horas
-* **Reducción global de tiempo:** 61.4%
+* **Reducción global de tiempo:** 56.4%
 
 ---
 
 ## 2. Costos Comparativos
 
-* **Costo sin IA (70 h × \$118.000):** \$8.260.000 COP
+* **Costo sin IA (62 h × \$118.000):** \$7.316.000 COP
 * **Costo con IA (27 h × \$118.000):** \$3.186.000 COP
 * **Licencias IA y herramientas:** \$1.120.000 COP
 * **Costo total con IA:** \$4.306.000 COP
 
-🔻 **Ahorro estimado:** \$3.954.000 COP (\~48%)
+🔻 **Ahorro estimado:** \$3.010.000 COP (\~41%)
 
 ---
 
@@ -241,14 +230,13 @@ Aplicando esta mejora a iniciativas más grandes:
 
 | Proyecto (Escala) | Horas Tradicional | Estimación con IA | Reducción Aproximada |
 | ----------------- | ----------------- | ----------------- | -------------------- |
-| Mediano           | 200 h             | \~78 h            | \~61%                |
-| Grande            | 400 h             | \~156 h           | \~61%                |
+| Mediano           | 200 h             | \~90 h            | \~55%                |
+| Grande            | 400 h             | \~180 h           | \~55%                |
 
-✅ Esto permite:
+Esto permite:
 
 * Entregas más rápidas
 * Menor desgaste del equipo
-* Costos humanos más bajos (hasta 50% menos)
 * Mayor tiempo disponible para innovación, QA o feedback
 
 ---
@@ -257,8 +245,8 @@ Aplicando esta mejora a iniciativas más grandes:
 
 El uso estratégico de herramientas de **Inteligencia Artificial** en desarrollo de software demuestra un impacto claro y medible:
 
-* Ahorros de **más del 60% en tiempo**
-* Reducciones de **casi 50% en costo total**
+* Ahorros de **más del 55% en tiempo**
+* Reducciones de **casi 40% en costo total**
 * Compensación efectiva del costo de licencias
 * Potencial para escalar eficiencia a múltiples proyectos
 
