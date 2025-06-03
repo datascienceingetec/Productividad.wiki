@@ -21,11 +21,11 @@
 
 ---
 
-## HU-API-001 (sin cambios de lógica base)
+## HU-API-001
 
 | Tarea                                | Puntos | Horas  | Costo Estimado  |
 | ------------------------------------ | ------ | ------ | --------------- |
-| Refactorización API base + endpoints | 5      | 10     | \$1.180.000     |
+| API base + endpoints | 5      | 10     | \$1.180.000     |
 | Autenticación con API Key            | 2      | 4      | \$472.000       |
 | Validación y manejo de errores       | 2      | 4      | \$472.000       |
 | Documentación Swagger o `.md`        | 2      | 4      | \$472.000       |
